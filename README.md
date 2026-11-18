@@ -158,7 +158,7 @@ You can also set this up as a systemd service, but that's out of scope for this 
 
 ```mermaid
 flowchart LR
-    B["Browser\nhttps://localhost:30098"] --> NS["NodePort Service\n:443"]
+    B["Browser\nhttps://localhost:30380"] --> NS["NodePort Service\n:443"]
     NS --> P["Dashboard Pod\n:443"]
 ```
 
